@@ -1,0 +1,9 @@
+El login permite identificar a un usuario antes de darle acceso a la aplicación.
+
+Algunas rutas deben estar protegidas porque contienen información privada o funciones importantes.
+
+Solo los usuarios autorizados deben poder modificar o consultar ciertos datos.
+
+No se deben exponer contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni otra información sensible.
+
+Esto ayuda a proteger la privacidad y la seguridad de los usuarios.
